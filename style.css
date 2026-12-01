@@ -1,16 +1,16 @@
 
 /* ==========================================
-   1. HERO SOLID GREEN BACKGROUND (INDEX PAGE)
+   1. HERO SECTION
    ========================================== */
 .hero-bg-section {
-    background-color: #009b3a !important;
+    background-color: transparent !important;
     color: white;
     padding: 60px 30px;
     border-radius: 12px;
 }
 
 /* ==========================================
-   2. UNIFORM HEADER & FOOTER STYLES
+   2. HEADER & FOOTER
    ========================================== */
 header, footer {
     background-color: #002060 !important;
@@ -18,7 +18,6 @@ header, footer {
     text-align: center !important;
 }
 
-/* Brand and footer text */
 .h2-font-size {
     font-size: 2rem !important;
     font-weight: 700 !important;
@@ -37,14 +36,14 @@ header, footer {
 }
 
 /* ==========================================
-   3. ABOUT PAGE BODY STYLING
+   3. ABOUT PAGE
    ========================================== */
 .about-body-bg {
     background-color: #f7fafc !important;
 }
 
 /* ==========================================
-   4. GENERAL BODY STYLING
+   4. GENERAL BODY BACKGROUND
    ========================================== */
 body {
     background-image: url("Sotho-People.jpg");
@@ -52,14 +51,14 @@ body {
     background-position: center center;
     background-repeat: no-repeat;
     background-attachment: fixed;
-
+    background-color: transparent;
     color: #2d3748;
     font-family: system-ui, -apple-system, sans-serif;
     min-height: 100vh;
 }
 
 /* ==========================================
-   5. CONTENT BOX STYLING
+   5. CONTENT BOX
    ========================================== */
 .content-box {
     background-color: white;
@@ -70,7 +69,7 @@ body {
 }
 
 /* ==========================================
-   6. PLACE IMAGE STYLING
+   6. PLACE IMAGES
    ========================================== */
 .place-img {
     width: 100%;
@@ -81,7 +80,7 @@ body {
 }
 
 /* ==========================================
-   7. DARK MODE THEME
+   7. DARK MODE
    ========================================== */
 .simple-dark-mode {
     background-color: #1a202c !important;
@@ -95,8 +94,7 @@ body {
     color: white !important;
 }
 
-/* Dark mode hero section */
 .simple-dark-mode .hero-bg-section {
-    background-color: #2d3748 !important;
+    background-color: transparent !important;
     color: white !important;
 }
