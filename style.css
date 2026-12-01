@@ -1,16 +1,18 @@
 
 /* ==========================================
-   1. HERO SECTION
+   1. HERO SECTION - TRANSPARENT BACKGROUND
    ========================================== */
 .hero-bg-section {
+    background: transparent !important;
     background-color: transparent !important;
-    color: white;
+    color: white !important;
     padding: 60px 30px;
     border-radius: 12px;
+    box-shadow: none !important;
 }
 
 /* ==========================================
-   2. HEADER & FOOTER
+   2. HEADER & FOOTER STYLING
    ========================================== */
 header, footer {
     background-color: #002060 !important;
@@ -36,32 +38,38 @@ header, footer {
 }
 
 /* ==========================================
-   3. ABOUT PAGE
+   3. ABOUT PAGE BACKGROUND
    ========================================== */
 .about-body-bg {
     background-color: #f7fafc !important;
 }
 
 /* ==========================================
-   4. GENERAL BODY BACKGROUND
+   4. HOMEPAGE BACKGROUND IMAGE
    ========================================== */
-body {
-    background-image: url("Sotho-People.jpg");
-    background-size: cover;
-    background-position: center center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    background-color: transparent;
-    color: #2d3748;
+html, body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body#myBody {
+    background-image: url("./Sotho-People.jpg") !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+
     font-family: system-ui, -apple-system, sans-serif;
+    color: white;
     min-height: 100vh;
 }
 
 /* ==========================================
-   5. CONTENT BOX
+   5. CONTENT BOX STYLING
    ========================================== */
 .content-box {
     background-color: white;
+    color: #2d3748;
     padding: 24px;
     border: 1px solid #e2e8f0;
     border-radius: 8px;
@@ -69,7 +77,7 @@ body {
 }
 
 /* ==========================================
-   6. PLACE IMAGES
+   6. PLACE IMAGE STYLING
    ========================================== */
 .place-img {
     width: 100%;
@@ -95,6 +103,7 @@ body {
 }
 
 .simple-dark-mode .hero-bg-section {
+    background: transparent !important;
     background-color: transparent !important;
     color: white !important;
 }
