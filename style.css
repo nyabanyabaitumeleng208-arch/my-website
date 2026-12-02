@@ -1,4 +1,7 @@
-
+/* ==========================================
+   1. HERO SOLID GREEN BACKGROUND (INDEX PAGE BOX)
+   ========================================== */
+/* HERO SECTION - FULL PAGE BACKGROUND IMAGE */
 .hero-bg-section {
     background-image: url("maletsunyanefalls.jpg");
     background-size: cover;
@@ -13,35 +16,46 @@
     border-radius: 0;
 }
 
+/* ==========================================
+   2. UNIFORM HEADER & FOOTER STYLES (CENTER ALIGNED)
+   ========================================== */
+/* FIXED: Removed aggressive display properties that overrode Bootstrap nav elements */
 header, footer {
-    background-color: #002060 !important; 
-    color: white !important; 
+    background-color: #002060 !important; /* Deep Lesotho Blue background */
+    color: white !important; /* White text */
     text-align: center !important;
 }
 
+/* Custom class making brand/footer text match a large bold H2 font size */
 .h2-font-size {
     font-size: 2rem !important; 
     font-weight: 700 !important;
     margin: 0;
 }
 
-
+/* Menu links styling */
 .nav-link {
     color: white !important;
     font-size: 1.1rem;
 }
 
 .nav-link:hover {
-    color: #ffc107 !important; 
+    color: #ffc107 !important; /* Gold Accent on hover to pop against the blue navbar */
     text-decoration: underline;
 }
 
+/* ==========================================
+   3. ABOUT PAGE BODY STYLING
+   ========================================== */
 .about-body-bg {
     background-color: #f7fafc !important;
 }
 
+/* ==========================================
+   4. GENERAL STRUCTURAL & HOME PAGE BACKGROUND STYLES
+   ========================================== */
 body {
-    background-color: #009b3a !important; 
+    background-color: #009b3a !important; /* Entire page body is green */
     color: #2d3748;
     font-family: system-ui, -apple-system, sans-serif;
 }
@@ -54,14 +68,16 @@ body {
     height: 100%; 
 }
 
+/* Renders your layout pictures perfectly proportional like your blueprint model */
 .place-img {
     width: 100%;
-    height: 200px;
-    object-fit: cover; 
+    height: 200px; /* Fixed height forces grid consistency */
+    object-fit: cover; /* Prevents squishing or distortion */
     border-radius: 6px;
     margin-top: 0px; 
 }
 
+/* Dark mode theme modifier styling */
 .simple-dark-mode {
     background-color: #1a202c !important;
     color: #edf2f7 !important;
